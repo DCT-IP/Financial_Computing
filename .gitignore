@@ -53,7 +53,8 @@ htmlcov/
 # Raw datasets (keep large source data out of Git)
 **/data/raw/*
 !**/data/raw/.gitkeep
-
+# Large datasets
+Inflation_Tracker/data/processed/*.csv
 # Temporary/generated outputs
 **/outputs/temp/
 **/outputs/cache/
